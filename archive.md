@@ -2,6 +2,30 @@
 
 Each day, the bot will add here the titles of the topics it covered, with links to their original sources, the most recent at the top.
 
+## 2026-11-29
+
+- Optimizing the Next Trait Solver of rustc : [Hacker News](https://donsz.nl/blog/optimizing-rustcs-next-trait-solver)
+- The Importance of Really Understanding What Is Going On : [Hacker News](https://blog.jsbarretto.com/post/understanding)
+- The Elephant in the Server Room: Over 50% of WordPress Sites Run PHP That Reaches End of Life in January : [Hacker News](https://adamgreenough.net/blog/wordpress-php-versions/)
+- Show HN: A QEMU RK3588 Emulator Running Unmodified Armbian Images : [Hacker News](https://github.com/petabyt/clanker-rkqemu)
+- Gmail's "Send as" Feature Ends in January 2027 : [Hacker News](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)
+- The Rise of Low-Precision Floating Point : [Hacker News](https://arxiv.org/abs/2611.00301)
+- Lua as a Query Language : [Hacker News](https://remy.wang/blog/lua-ql.html)
+- Anthropic Denies That Claude Is Trained to Sabotage Work : [TechCrunch](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)
+- This New Sports App Is Designed Specifically for Women's Sports : [TechCrunch](https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/)
+- FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have : [Hacker News](https://arxiv.org/abs/2609.37693)
+- The M-Vave FM-1 FM Synthesizer and the Success of Open Source : [Hacker News](https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source)
+- Google Antigravity ACP Using "custom-agent" Consumes 4 Times More Quota per Token : [Hacker News](https://github.com/google-antigravity/antigravity-cli/issues/1890)
+- Get a Cable Modem, Go to Jail \(1999\) : [Hacker News](http://telecom.csail.mit.edu/judy-sammel.html)
+- Domes : [Hacker News](https://www.shelterpub.com/domes)
+- Your Family Should Share a Two-Factor Authentication Code : [Hacker News](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/)
+- Borland's DOS Compilers, Rebuilt from Their Own Binaries : [Hacker News](https://github.com/abedegno/borland-reborn)
+- Disk Utility Deserves More Care and Attention : [Hacker News](https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/)
+- Show HN: A Free Online PDF Editor That Runs in the Browser : [Hacker News](https://pdfbop.com/)
+- An Exhaustive Review of Hover Areas in Design Tools : [Hacker News](https://tldraw.dev/blog/a-review-of-design-tool-hover-areas)
+- So You Want to Build a Mainstream Formally Verifiable Language : [Hacker News](https://danilafe.com/blog/verifiable_language/)
+- Rocket, an Indian Rival to Lovable and Replit, Is Shutting Down : [TechCrunch](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/)
+
 ## 2026-11-28
 
 - Kimi for Science: More scientific ideas, made possible : [Hacker News](https://www.kimi.ai/news/kimi-for-science-program)
