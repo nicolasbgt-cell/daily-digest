@@ -2,6 +2,44 @@
 
 Each day, the bot will add here the titles of the topics it covered, with links to their original sources, the most recent at the top.
 
+## 2026-11-30
+
+- Claude and I found a dwarf planet candidate : [Hacker News](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
+- The state of Rust allocators in 2026: stabilised : [Hacker News](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/)
+- If you want failover to work well, use it often : [Hacker News](https://bencane.com/posts/2026-11-25-failover-often/)
+- Self-hosted software development factory : [Hacker News](https://kudmitry.com/articles/self-hosted-software-development-factory/)
+- Nearly 2 billion credentials exposed in a publicly accessible database : [Hacker News](https://www.expressvpn.com/research/2billion-credentials-exposed)
+- TrojanMaxxing: one-shotting VLM backdoors with weight-space programming : [Hacker News](https://arxiv.org/abs/2611.27425)
+- Banned from Google? : [Hacker News](https://bannedfromgoogle.com/)
+- India's Astrobase raises $75M to build SpaceX-style reusable rockets : [TechCrunch](https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/)
+- From smart contact lenses to smart bandages, tech is getting closer to the human body : [TechCrunch](https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/)
+- Whatever you do with AI, don't use it to secretly record your dates : [TechCrunch](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/)
+- SpaceX denies that Starlink was used by the Iranian military against the U.S. : [TechCrunch](https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/)
+- QuietOn 4 noise cancellation buds work well in India's loud surroundings, but have one big gripe : [TechCrunch](https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/)
+- TechCrunch Mobility: Uber and Nuro enter Waymo's turf : [TechCrunch](https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/)
+- So, how fast is numerical computation in Lean? : [Hacker News](https://robertboy18.github.io/TorchLean-Verified-Examples/week-09-floatlib-benchmarks/)
+- Emulator for Symbolics XL-1200 Lisp machine : [Hacker News](https://unya.github.io/xl1200-emu/)
+- Apple suspended my dev account 69 days ago and no human will respond : [Hacker News](https://news.ycombinator.com/item?id=50697631)
+- Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs : [Hacker News](https://github.com/QuixiAI/nvdriver)
+- Roc version 0.1.0, eight years in the making : [Hacker News](https://rtfeldman.com/roc-0.1.0)
+- Cloth simulation with XBPD : [Hacker News](https://ricar.do/2026/11/26/cloth-sim.html)
+- Edge AI in wonderland : [Hugging Face](https://huggingface.co/blog/Arm/edge-ai-in-wonderland)
+- I built an LLM where Gemini 4 wrote the initial weights as code \(97% of bytes\) : [Hacker News](https://weights-as-code.pages.dev/)
+- Uncovering hidden TCP throttling in the Linux kernel : [Hacker News](https://www.cdn77.com/blog/debugging-nginx-linux-contribution)
+- Letter to a junior technical writer : [Hacker News](https://passo.uno/letter-to-a-junior-tech-writer/)
+- Open-source, GPU-first EM simulation and automated meshing for KiCad : [Hacker News](https://github.com/0xSufi/fieldforge)
+- Granite Docling V2: compact vision-language models for end-to-end document conversion : [Hugging Face](https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models)
+- AutoFA: towards targeted AI improvement : [Hugging Face](https://huggingface.co/blog/nvidia/autofa)
+- Anthropic delays its next AI model as Amodei calls for laws to slow the frontier : [TechCrunch](https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/)
+- Most adults would quit social media rather than comply with digital ID age checks : [TechCrunch](https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/)
+- Gigabyte says Nvidia server reportedly in China was shipped to Malaysia : [TechCrunch](https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/)
+- Apple Music's Replay 2026 launches alongside new 'Replay All Time' dashboard : [TechCrunch](https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/)
+- Apple strikes deals with news publishers to make Siri AI more useful : [TechCrunch](https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/)
+- This startup uses AI to predict building and bridge collapses from space : [TechCrunch](https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/)
+- Next-gen CPU startup Nuvacore hits $2.2B valuation : [TechCrunch](https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/)
+- Google to roll out SMS verification to resolve automated account locks : [TechCrunch](https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/)
+- Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google : [TechCrunch](https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/)
+
 ## 2026-11-29
 
 - Optimizing the Next Trait Solver of rustc : [Hacker News](https://donsz.nl/blog/optimizing-rustcs-next-trait-solver)
