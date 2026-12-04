@@ -2,6 +2,45 @@
 
 Each day, the bot will add here the titles of the topics it covered, with links to their original sources, the most recent at the top.
 
+## 2026-12-04
+
+- US banks are sharing Social Security numbers with Reddit and X : [TechCrunch](https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/), [Hacker News](https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/)
+- Jensen Huang pushed around by US senators : [TechCrunch](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/), [TechCrunch](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/)
+- Keeping HTTPS Connections Safe in Chrome : [Hacker News](https://blog.google/security/keeping-https-connections-safe-in-chrome/)
+- Memtest86 v9.10 adds NUMA support for multi-socket servers : [Hacker News](https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10)
+- I quit big tech to build with AI : [Hacker News](https://drawsolve.com/blog/building-with-ai)
+- Qwen4-35B-A3B : [Hacker News](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- How far behind are open-weight models? : [Hacker News](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html)
+- Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090 : [Hacker News](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090)
+- Rex is now available to everyone : [Hacker News](https://www.superlogical.com/updates/rex-available-to-everyone)
+- Post-quantum key exchange in Tailscale v1.106 : [Hacker News](https://tailscale.com/blog/pqc-key-exchange)
+- OpenAI Is Struggling to Raise Capital: ‘Air has come out of the bubble’ : [Hacker News](https://futurism.com/artificial-intelligence/openai-financial-trouble)
+- MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model : [Hacker News](https://github.com/MiniMax-AI/MiniMax-M4)
+- Laravel for COBOL : [Hacker News](https://github.com/pihedy/laravel-cobol)
+- Prelude 9B open European model : [Hacker News](https://openeurollm.eu/blog/prelude-announcement)
+- How to hard-fork to save most funds in a quantum emergency \(2024\) : [Hacker News](https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901)
+- Man hooks up his 1994 Jeep Cherokee to ChatGPT : [Hacker News](https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding)
+- Welcome Qwen 4: Cutting-edge intelligence on-device : [Hugging Face](https://huggingface.co/blog/qwen4)
+- Warren says Jensen Huang lied to Congress and should be prosecuted : [TechCrunch](https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/)
+- Trump backs congressional investigation into Jensen Huang : [TechCrunch](https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/)
+- Vibe-coding startups look to advertising for growth, but spam risks loom : [TechCrunch](https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/)
+- The most important indicator in AI hasn't turned red yet : [TechCrunch](https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/)
+- How I almost found the eMudhra d=4 Private Key : [Hacker News](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html)
+- Intellectual Debt After Generative AI : [Hacker News](https://www.noemamag.com/intellectual-debt-after-generative-ai/)
+- Future of Software Is Open Source : [Hacker News](https://bexx.io/post/future-of-software-is-open-source/)
+- Avoiding embarrassment is getting expensive : [Hacker News](https://tornikeo.com/avoiding-embarrassment/)
+- A former textile factory in Lithuania aims to become Europe's largest tech campus : [TechCrunch](https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/)
+- An OS with no threads: The Actor Model : [Hacker News](https://www.timdbg.com/posts/dbgos-actor-model/)
+- Ask HN: What non-AI products are you working on? : [Hacker News](https://news.ycombinator.com/item?id=50760079)
+- Taking Trainium3 to the Track: Generating Videos with LTX-2.5 : [Hugging Face](https://huggingface.co/blog/video-trainium3)
+- Examining a vintage RAM chip, I find a counterfeit with a different die \(2017\) : [Hacker News](https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html)
+- Wax: A User-Friendly Syntax for WebAssembly : [Hacker News](https://tarides.com/blog/2026-11-26-wax/)
+- Fears over OpenAI missing revenue targets prompt tech sell-off : [Hacker News](https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off)
+- Ash: a leading Physical AI model built for the edge : [Hugging Face](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)
+- No, Amazon didn't lay off Goodreads' entire engineering team \(just some of them\) : [TechCrunch](https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/)
+- Data centers and startups face big changes with new permitting bill : [TechCrunch](https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/)
+- The biggest obstacle to runaway AI is paying for compute : [TechCrunch](https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/)
+
 ## 2026-12-03
 
 - NSA recommends immediate transition to post-quantum cryptography : [Hacker News](https://words.filippo.io/nsa-advisory/)
