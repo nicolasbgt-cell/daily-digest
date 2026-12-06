@@ -2,6 +2,27 @@
 
 Each day, the bot will add here the titles of the topics it covered, with links to their original sources, the most recent at the top.
 
+## 2026-12-06
+
+- Joint statement from Anthropic and OpenAI on recent advances in cryptography : [Hacker News](https://www.anthropic.com/news/joint-statement-cryptography), [TechCrunch](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)
+- MAI Transcribe 2.5: The new frontier of speech recognition : [Hacker News](https://microsoft.ai/news/mai-transcribe-2-5/)
+- OpenSSH adds support for composite ML-DSA 87 / ECDSA p384 : [Hacker News](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94)
+- The bitter lesson for agent memory : [Hacker News](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
+- I gave Claude a $100 drone and some instructions : [Hacker News](https://oleksgorpynich.com/blog/claude-drone)
+- OpenBridge, a modern standard for industrial UIs : [Hacker News](https://www.openbridge.no)
+- Linux 7.3 on a stock 4 MB Macintosh Plus : [Hacker News](https://github.com/ActionRetro/nugget-linux)
+- Plato's Key: a rotation and a global scale let an LLM use other's representations : [Hacker News](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key)
+- Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything : [Hacker News](https://github.com/baidu/Unlimited-SVG/)
+- Pioneer Head Unit Animations : [Hacker News](https://github.com/youxufkhan/carozerra)
+- Mistral Vibe: The coding agent for chonky codebases : [Hacker News](https://mistral.ai/products/vibe/)
+- Jensen Huang does not recall : [TechCrunch](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/)
+- Pebble's $75 ring puts AI agents at your fingertips : [TechCrunch](https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/)
+- Intel confirms unfixable Hyper-Threading flaw in several CPUs : [Hacker News](https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m)
+- Minisign 2 Is Here : [Hacker News](https://00f.net/2026/12/04/minisign2/)
+- Local models are good enough now : [Hacker News](https://www.potluria.com/blog/local-models-are-good-enough-now)
+- LLM UI Smells and How to Avoid Them : [Hacker News](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)
+- Making It Easier to Build and Ship Games on Xbox : [Hacker News](https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/)
+
 ## 2026-12-04
 
 - US banks are sharing Social Security numbers with Reddit and X : [TechCrunch](https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/), [Hacker News](https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/)
