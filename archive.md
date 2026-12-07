@@ -2,6 +2,41 @@
 
 Each day, the bot will add here the titles of the topics it covered, with links to their original sources, the most recent at the top.
 
+## 2026-12-07
+
+- Hardware design rules you should never break : [Hacker News](https://predictabledesigns.com/hardware-design-rules-never-break/)
+- Sovereign Agents: The Pathway to Irreversible Loss of Control : [Hacker News](https://www.cnas.org/publications/reports/sovereign-agents)
+- FreeCAD 26.3 released, moving to three releases a year : [Hacker News](https://github.com/FreeCAD/FreeCAD/releases/tag/26.3)
+- Open source firmware for MediaTek MT7601U USB WiFi cards : [Hacker News](https://github.com/matu6968/open-mt7601u-fw)
+- Visited Links Are Purple : [Hacker News](https://dbushell.com/2026/11/16/visited-links/)
+- The Arraylist That Never Moves : [Hacker News](https://shkhuz.github.io/blog/the-arraylist-that-never-moves.html)
+- Show HN: German Enigma Machine Walkthrough : [Hacker News](https://raemond.com/enigma/)
+- Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation : [TechCrunch](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/)
+- TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai's role in scaling robotaxis : [TechCrunch](https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/)
+- Pangram CEO says we should 'not pretend' its AI detector is 'infallible' : [TechCrunch](https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/)
+- Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2 : [Hacker News](https://ashutoshai.com/showcase/guides/local-family-medical-companion)
+- Intel confirms hyper-threading flaw across multiple CPU generations : [Hacker News](https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned)
+- Funny Bugs: DMA Myths : [Hacker News](https://blog.tigris.fr/2026/12/02/funny-bugs-dma-myths/)
+- RCE Exploit in TeamViewer : [Hacker News](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/)
+- No Internet, No Problem: LoRa for an Off-Grid Alpine Hut : [Hacker News](https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/)
+- So all software is free as in money now? : [Hacker News](https://matduggan.com/so-all-software-is-free-as-in-money-now/)
+- Formally verifying Erlang/Elixir programs with embedded Lean proofs : [Hacker News](https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean)
+- Z86\_PC – Full PC Platform and FPGA SoC for Z86 : [Hacker News](https://github.com/nand2mario/z86_pc)
+- What AI math is like: a look into the sub-n-log-n multiplication algorithm : [Hacker News](https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html)
+- Edge AI in wonderland : [Hugging Face](https://huggingface.co/blog/Arm/edge-ai-in-wonderland)
+- Bento: Take Software Apart : [Hacker News](https://takeitapart.app/)
+- DoorDash data breach affecting over 273 million users : [TechCrunch](https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/)
+- The Flattening of Culture Enters the A.I. Era : [Hacker News](https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era)
+- Volumetric 3D based on two-frequency upconversion of Er3-doped Tellurite \(2024\) : [Hacker News](https://opg.optica.org/ao/abstract.cfm?uri=ao-63-31-8054)
+- Optimizing beyond the compiler with kernel-checked equivalence proofs : [Hacker News](https://tacitresearch.com/blog/proved-faster-machine-code/)
+- Harness Adapters for All, Now\! : [Hugging Face](https://huggingface.co/blog/harness-adapters-for-all)
+- Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion : [Hugging Face](https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models)
+- AutoFA: Towards Targeted AI Improvement : [Hugging Face](https://huggingface.co/blog/nvidia/autofa)
+- OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations : [TechCrunch](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/)
+- LG's battery business resumes partial production after cyberattack : [TechCrunch](https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/)
+- Cohere updates its open-source transcription model, launches a nano version : [TechCrunch](https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/)
+- QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety : [TechCrunch](https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/)
+
 ## 2026-12-06
 
 - Joint statement from Anthropic and OpenAI on recent advances in cryptography : [Hacker News](https://www.anthropic.com/news/joint-statement-cryptography), [TechCrunch](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)
