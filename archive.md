@@ -2,6 +2,44 @@
 
 Each day, the bot will add here the titles of the topics it covered, with links to their original sources, the most recent at the top.
 
+## 2026-12-09
+
+- Google's Nano Banana 3 adds layers for pro image editing : [Hacker News](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/), [TechCrunch](https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/)
+- Anthropic bans use of Claude to research encryption vulnerabilities : [Hacker News](https://web.eecs.umich.edu/~paulgrub/essay.html), [TechCrunch](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/)
+- US charges over Nvidia chip diversion to Megaspeed : [TechCrunch](https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/)
+- Anneal: formal verification for Rust programs in Lean 4 : [Hacker News](https://github.com/google/anneal)
+- Windows Subsystem for macOS : [Hacker News](https://github.com/mxhm11cr/WSM)
+- The Intel 8087 chip: logarithm algorithms : [Hacker News](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html)
+- Vega : [Hacker News](https://www.nianticspatial.com/blog/vega)
+- Daemonless.io: over 160 native FreeBSD OCI containers : [Hacker News](https://daemonless.io/)
+- State of AI, 2026 : [Hacker News](https://openrouter.ai/state-of-ai/2026)
+- Building a networking switch ASIC chip : [Hacker News](https://essenceia.github.io/projects/expresso/)
+- SPECTER3: embeddings for scientific search and patent retrieval : [Hugging Face](https://huggingface.co/blog/allenai/specter3)
+- Harness Engineering Through Configuration: what VAKRA taught CUGA : [Hugging Face](https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra)
+- Elon Musk's Tesla-SpaceX mega-merger was never going to add up : [TechCrunch](https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/)
+- Microsoft calls for AI laws, warning agents are slipping out of human control : [TechCrunch](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/)
+- Robotics startup Mecka raises $126M at $1.4B valuation two months after last round : [TechCrunch](https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/)
+- Making sense of Silicon Valley's fears of broken web encryption : [TechCrunch](https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/)
+- Concept raises $18M to teach AI agents to be good coworkers : [TechCrunch](https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/)
+- Quiver debuts a newsreader that uses AI to organize articles by topic : [TechCrunch](https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/)
+- Canva launches Cora, a new AI assistant, after layoffs and slowing growth : [TechCrunch](https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/)
+- Crypto wunderkind raises $35M from a16z, Thrive to solve AI's fundamental cybersecurity problem : [TechCrunch](https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/)
+- Nothing's $199 notetaking earbuds are the company's first bet on AI productivity : [TechCrunch](https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/)
+- Canada shooting: the shooter bypassed ChatGPT safeguards within seconds : [Le Figaro](https://www.lefigaro.fr/international/tuerie-au-canada-la-tireuse-a-contourne-les-garde-fous-de-chatgpt-en-quelques-secondes-20261209)
+- Microsoft's president worries about a language used by AI models that humans do not understand : [Le Figaro](https://www.lefigaro.fr/secteur/high-tech/le-president-de-microsoft-s-inquiete-d-un-langage-employe-par-les-modeles-d-intelligence-artificielle-que-les-humains-ne-comprennent-pas-20261208)
+- Confessions of a Good Samaritan Coder : [Hacker News](https://www.dgt.is/blog/2026-12-06-good-samaritan-coder/)
+- I am curious about the anti-AI motivations : [Hacker News](https://twitter.com/ID_AA_Carmack/status/2130364067005251907)
+- Spotify lays off 400 people as part of broad restructuring : [TechCrunch](https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/)
+- Reflection Robotics' new model aims to one-shot electronics manufacturing : [TechCrunch](https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/)
+- Theta, the first foundation model of neural networks : [Hacker News](https://weightspacelabs.ai/theta/)
+- Solving the K8s-1M Problem : [Hacker News](https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/)
+- Can your agent's memory find the answer? Introducing recall-eval : [Hugging Face](https://huggingface.co/blog/recall-eval)
+- EVA-Bench goes multilingual: what English scores don't tell you : [Hugging Face](https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual)
+- AgentPhone raises $4.5M to give AI agents their own phone numbers : [TechCrunch](https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/)
+- Google launches Gemini minis, cute assistants like Dots and Muse to help with work : [TechCrunch](https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/)
+- This tiny pink Amazon gadget listened to my conversations for four days, and everyone else's too : [TechCrunch](https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/)
+- Rivian's answer to Tesla FSD will unlock another $250M investment from Uber : [TechCrunch](https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/)
+
 ## 2026-12-08
 
 - Thermal batteries are heating up : [TechCrunch](https://techcrunch.com/2026/12/08/move-other-lithium-ion-thermal-batteries-are-heating-up/), [TechCrunch](https://techcrunch.com/2026/12/08/move-over-lithium-ion-thermal-batteries-are-heating-up/)
