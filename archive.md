@@ -2,6 +2,36 @@
 
 Each day, the bot will add here the titles of the topics it covered, with links to their original sources, the most recent at the top.
 
+## 2026-12-12
+
+- GPT-6.3 Astra : [Hacker News](https://openai.com/index/introducing-gpt-6-3-astra/), [Hacker News](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)
+- Notes on the TRACE Act : [Hacker News](https://neilmacintyre.com/posts/trace-act/)
+- Cosmopolitan v5.0 : [Hacker News](https://github.com/jart/cosmopolitan/releases/tag/5.0.0)
+- Portable Markdown, a PDF alternative : [Hacker News](https://portablemarkdown.com)
+- I built a retro game console for my kids : [Hacker News](https://simedw.com/2026/12/10/skiva-retro-console/)
+- Detecting unreported random number generation in scientific papers : [Hacker News](https://moreisdifferent.blog/p/detecting-random-number-generator)
+- Jank is being renamed to ClojureNative : [Hacker News](https://jank-lang.org/blog/2026-12-11-clojurenative/)
+- AI Era: an open timeline of artificial intelligence since 1700 : [Hacker News](https://eraofai.org/)
+- I upgraded my home network to 10 Gb/s for 8 Gb/s Internet : [Hacker News](https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html)
+- Crush v1.0 : [Hacker News](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)
+- A statement from cryptography researchers : [Hacker News](https://cryptography-letter.ai)
+- Zoox co-founder's newest project is a shape-shifting delivery robot : [TechCrunch](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/)
+- SpaceX is building a 64-foot wall around its data center : [TechCrunch](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/)
+- Anthropic co-founder Tom Brown is giving kids a piece of the AI boom : [TechCrunch](https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/)
+- Threads gets its own version of Instagram's Close Friends : [TechCrunch](https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/)
+- SpaceX-inspired heat pump startup raises $320M to cool data centers : [TechCrunch](https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/)
+- Sex, drugs, and security clearances: the trouble with nationalizing AI : [TechCrunch](https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/)
+- Search smuggling: AI rigs its research to prove its point : [Hacker News](https://www.danshapiro.com/blog/2026/12/search-smuggling/)
+- Managing Ubuntu Desktops as Code : [Hacker News](https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html)
+- Humans have rights, machines do not : [Hacker News](https://spectrum.ieee.org/human-vs-machine-rights)
+- Show HN: Building a peer-to-peer Internet : [Hacker News](https://github.com/plainprince/pwb)
+- Apple Store employees sign customers up for auto-renewing trial without consent : [Hacker News](https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups)
+- LakeFS outperforms Mountpoint for Amazon S3 on MLPerf Storage : [Hacker News](https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/)
+- Phosphor3D \(3D rendering in HTML5 like in 1996\) : [Hacker News](https://engineersneedart.com/blog/phosphor/phosphor.html)
+- Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch : [Hacker News](https://github.com/Azzurriii/egron)
+- What the old Internet was and why it was better : [Hacker News](https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html)
+- To protect original works, an Australian university creates a font unreadable to AI : [Le Figaro](https://www.lefigaro.fr/culture/pour-proteger-les-oeuvres-originales-une-universite-australienne-creee-une-police-illisible-pour-l-ia-20261212)
+
 ## 2026-12-11
 
 - A hacker claims to have compromised global passport and visa systems : [Hacker News](https://eaton-works.com/2026/12/10/god-mode-at-the-border/), [Le Figaro](https://www.lefigaro.fr/actualite-france/emmanuel-macron-boris-johnson-prince-harry-un-hacker-affirme-avoir-recupere-des-passeports-et-demandes-de-visas-de-personnalites-20261211)
