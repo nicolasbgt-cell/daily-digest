@@ -2,6 +2,30 @@
 
 Each day, the bot will add here the titles of the topics it covered, with links to their original sources, the most recent at the top.
 
+## 2026-12-13
+
+- Memory-safe C and C\+\+, checked at compile time : [Hacker News](https://safe-c-project.github.io/)
+- OpenAI's proof of the Extended Riemann Hypothesis passes Lean checks : [Hacker News](https://math.mit.edu/~drew/erh/)
+- Extracting smart home device firmware with electromagnetic fault injection : [Hacker News](https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md)
+- Installing a PWA just became much easier : [Hacker News](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/)
+- Where does P-256 live in a passport? : [Hacker News](https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/)
+- TableTop-Beamer: atmospheric projection mapping for tabletop board games : [Hacker News](https://github.com/McFredward/TableTop-Beamer)
+- Zinc: an OCaml bytecode CPU on FPGA : [Hacker News](https://www.tunbury.org/2026/12/02/zinc-fpga/)
+- MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS and more : [Hacker News](https://www.openwall.com/lists/oss-security/2026/12/12/5)
+- Unblockable communication with gravity : [Hacker News](https://arxiv.org/abs/2511.16710)
+- Google may have paused its work with data labeling startup Mercor : [TechCrunch](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)
+- Can Rivian's adventurous spirit survive the robotaxi era? : [TechCrunch](https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/)
+- Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers : [TechCrunch](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)
+- Ace Music V1 Flash: local open-weight text-to-song : [Hacker News](https://github.com/ACE-Music/ACE-Music-V1-Flash)
+- Tracing PostgreSQL production builds with eBPF and DWARF : [Hacker News](https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html)
+- RScode: a VSCode clone in Rust : [Hacker News](https://github.com/rokartur/rscode)
+- OriDomi: fold the DOM like paper : [Hacker News](https://oridomi.dmotz.net/)
+- The CertiRocq verified compiler : [Hacker News](https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/)
+- The GradScaler implosion: how filtered-out NaN gradients became NaN weights : [Hacker News](https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans)
+- I turned my hometown into a 144 km² open world by talking to an old Echo Dot : [Hacker News](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/)
+- First steps on a new server : [Hacker News](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/)
+- A patching playbook built from 500 merged fixes : [Hacker News](https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/)
+
 ## 2026-12-12
 
 - GPT-6.3 Astra : [Hacker News](https://openai.com/index/introducing-gpt-6-3-astra/), [Hacker News](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)
