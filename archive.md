@@ -2,6 +2,40 @@
 
 Each day, the bot will add here the titles of the topics it covered, with links to their original sources, the most recent at the top.
 
+## 2026-12-14
+
+- I'm leaving Canonical and planning to support open source software in Namibia : [Hacker News](https://vurt.org/articles/leaving-canonical/)
+- Linux for M4 Macs with Vulkan 1.4; M5 launch imminent; Gravity Linux release : [Hacker News](https://gravitylinux.org/blog/m4-release/)
+- Slatedb, Etcd in Rust : [Hacker News](https://github.com/slatedb/slatedb)
+- An interactive HDD simulator : [Hacker News](https://bitrotlab.com/hdd-simulator/)
+- The SØPHIA Android app can spot undercover police cars using Wi-Fi and Bluetooth : [Hacker News](https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth)
+- Photographic VR at 30 FPS on a 90 MHz Pentium in 1994 : [Hacker News](https://colo.to/vtv.html)
+- Instagram, WhatsApp and Meta services hit by a massive outage this Monday : [Le Figaro](https://www.lefigaro.fr/secteur/high-tech/whatsapp-instagram-messenger-les-services-de-meta-touches-par-une-panne-massive-ce-lundi-20261214)
+- Native macOS on OnePlus Pad 2 Pro : [Hacker News](https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md)
+- The best apps to make new friends right now : [TechCrunch](https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/)
+- Claude users' biggest request is AI safety : [TechCrunch](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)
+- The quiet Washington firm that helped bring down Megaspeed says it's just the tip of the iceberg : [TechCrunch](https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/)
+- TechCrunch Mobility: Rivian's big autonomy bet is starting to pay off : [TechCrunch](https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/)
+- There's more to the AI viking slop circulating on the internet : [TechCrunch](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/)
+- An update from Woolworths Group : [Hacker News](https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html)
+- Loading the dice in SQLite : [Hacker News](https://philipotoole.com/loading-the-dice-in-sqlite/)
+- Google Fi adds Verizon as a second 5G network : [Hacker News](https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/)
+- GitHub Sponsors is still not paying thousands of dollars to open source developers : [Hacker News](https://tadhglewis.dev/github-sponsors-not-paid/)
+- DeepSeek-v4.1-Flash-1214 : [Hacker News](https://api-docs.deepseek.com/zh-cn/updates/)
+- Google Antigravity CLI: 287 GB written in about 3.5 hours for a 25 MB background task log : [Hacker News](https://github.com/google-antigravity/antigravity-cli/issues/1641)
+- Advent of NT4 : [Hacker News](https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html)
+- Radio ga ga replaces screens with analog dials and an e-ink display for AI audio : [Hacker News](https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/)
+- The EU imposes sanctions on Iran after cyberattacks targeting refrigerators in France : [Le Figaro](https://www.lefigaro.fr/international/l-union-europeenne-a-annonce-imposer-des-sanctions-a-l-iran-apres-des-cyberattaques-visant-des-refrigerateurs-en-france-20261214)
+- Algorithmic wage experiments destabilize nurses : [Hacker News](https://ainowinstitute.org/publications/research/same-gig-different-pay)
+- If Lisp and C made a super-baby : [Hacker News](https://x2c-lang.dev/)
+- GPUI Kit 1.0 : [Hacker News](https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0)
+- Has the tech industry gone mad? : [Hacker News](https://slissner.com/posts/has-the-tech-industry-just-gone-mad/)
+- Force people to form models : [Hacker News](https://bugsingrass.substack.com/p/some-things-i-noticed-taing)
+- Rails-formal: TLA\+ models of concurrent designs in Ruby on Rails : [Hacker News](https://github.com/rafaelfranca/rails-formal)
+- Show HN: Pomar – small, fast-compiling systems programming language : [Hacker News](https://bbodi.github.io/pomarlang/)
+- Harness adapters for all, now\! : [Hugging Face](https://huggingface.co/blog/harness-adapters-for-all)
+- G20: British Prime Minister announces a « firm » response to a cyberattack attributed to Russia : [Le Figaro](https://www.lefigaro.fr/international/g20-le-premier-ministre-britannique-annonce-une-riposte-ferme-a-une-cyberattaque-imputee-a-la-russie-20261214)
+
 ## 2026-12-13
 
 - Memory-safe C and C\+\+, checked at compile time : [Hacker News](https://safe-c-project.github.io/)
