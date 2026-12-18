@@ -2,6 +2,45 @@
 
 Each day, the bot will add here the titles of the topics it covered, with links to their original sources, the most recent at the top.
 
+## 2026-12-18
+
+- Mistral unveils two new models : [Hacker News](https://mistral.ai/news/mistral-5/), [TechCrunch](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/)
+- Open-source \~30 MB Go alternative to OpenAI Skydive : [Hacker News](https://github.com/web-casa/divemakeup)
+- Gmail keeps Send as for third-party accounts : [Hacker News](https://support.google.com/mail/answer/17101213?hl=en)
+- NoModem: LTE on a $5 ESP32-S3, with no modem or SIM card : [Hacker News](https://github.com/jonathanmuller/NoModem)
+- Formal verification of Signal's security at the machine-code level : [Hacker News](https://arxiv.org/abs/2612.26424)
+- Mathocalypse Tracker : [Hacker News](https://defensesindepth.bio/mathocalypse-tracker/)
+- Magnolia, a free post-quantum certificate authority operated in Europe : [Hacker News](https://blog.magnolia-ca.eu/hello/)
+- 1Password autofill leaked name, email and partial card numbers : [Hacker News](https://www.terra.security/blog/1leak-1password-autofill-leak)
+- Claude Conjectures : [Hacker News](https://www.anthropic.com/conjectures)
+- Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: why the prompt language matters : [Hugging Face](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts)
+- Segmentation and text-free pointing added to vLLM for Molmo 3 : [Hugging Face](https://huggingface.co/blog/allenai/molmo3-vllm)
+- Granite Switch 4.1.2: augmenting frontier models with Granite Switch : [Hugging Face](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2)
+- Mapping the AI evaluation ecosystem: expertise, access and openness : [Hugging Face](https://huggingface.co/blog/mapping-evaluation-ecosystem)
+- Thinking Machines launches its real-time AI model in limited preview, seven months after first showing it : [TechCrunch](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/)
+- India's deep tech ambitions collide with its VCs' appetite for risk : [TechCrunch](https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/)
+- Tesla Cybercab crash in Texas comes amid robotaxi expansion : [TechCrunch](https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/)
+- Grok offered suicide advice to a man who gambled away his savings, lawsuit says : [TechCrunch](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/)
+- Mercor acknowledges customers paused projects after security incident : [TechCrunch](https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/)
+- Lutnick stands by embattled Nvidia CEO Jensen Huang : [TechCrunch](https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/)
+- Lutnick says he will require tech to brick chips and GPUs smuggled into China : [TechCrunch](https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/)
+- Autofac could automate small pipes, potentially a big business : [TechCrunch](https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/)
+- Lovable now lets you vibe-code native iOS and Android apps : [TechCrunch](https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/)
+- Claude will now let you trigger tasks and write emails by voice : [TechCrunch](https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/)
+- Nvidia's board told to testify publicly about chip smuggling next year : [TechCrunch](https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/)
+- What should students of machine learning still learn? : [Hacker News](https://arxiv.org/abs/2612.28743)
+- Lies, damned lies, and AI benchmarks : [Hacker News](https://hamel.dev/blog/posts/benchmarks/)
+- IP address retention by ISPs approved in Germany : [Hacker News](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328)
+- Show HN: Everything Is Shit Now : [Hacker News](https://enshittification.peng.ly/)
+- Glasskube \(YC S24\) is hiring a founding GTM in Chicago : [Hacker News](https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm)
+- My first hardware project in Shenzhen : [Hacker News](https://livingmechanisms.com/blog/piaf-in-shenzhen/)
+- Long live Anna's Archive : [Hacker News](https://murugappan.com/long-live-annas-archive/)
+- Contabo got hacked: how bad is it? : [Hacker News](https://chalmovsky.com/posts/contabo)
+- The future of libjpeg-turbo : [Hacker News](https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959)
+- The finest Qwen4 harness adapters: a single LoRA adapter for agentic coding : [Hugging Face](https://huggingface.co/blog/qwen4-harness-adapters)
+- Swarms, solos, message boards and Artifactory: when does a swarm benefit from talking? : [Hugging Face](https://huggingface.co/blog/training-swarms-part-2)
+- Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets : [Hugging Face](https://huggingface.co/blog/hf-s3ream)
+
 ## 2026-12-17
 
 - Upcoming critical PHP security release : [Hacker News](https://www.php.net/archive/2026.php), [Hacker News](https://news.ycombinator.com/item?id=50936068)
