@@ -2,6 +2,32 @@
 
 Each day, the bot will add here the titles of the topics it covered, with links to their original sources, the most recent at the top.
 
+## 2026-12-19
+
+- Expanding safeguards on AI research : [Hacker News](https://www.anthropic.com/news/expanding-safeguards-ai-research)
+- Muse Glimmer 1.5 : [Hacker News](https://dev.meta.ai/models/muse-glimmer)
+- 42% of sites that accepted Reject all still loaded trackers : [Hacker News](https://opendingo.com/research/2026-11-popular-websites)
+- Redis confirms GitHub breach: hijacked accounts reach signing key : [Hacker News](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key)
+- New CockroachDB versions will become closed source : [Hacker News](https://www.cockroachlabs.com/blog/source-code-protection/)
+- Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano \(95B\) : [Hacker News](https://github.com/V3sr/chonk.cpp)
+- Three bugs in Anthropic's verified Rattle parser : [Hacker News](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
+- Swarmholler: offline search of Anna's Archive and other book and paper catalogs : [Hacker News](https://github.com/emberian/swarmholler)
+- Cybersecurity leaders are not alright : [TechCrunch](https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/)
+- a16z star Martin Casado explains why we shouldn't fear an AI security apocalypse : [TechCrunch](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/)
+- EFF calls on Google to let everyone turn off AI in Search and launches an AI-removing extension : [TechCrunch](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)
+- Anthropic wants to slow AI development. Wall Street is betting on acceleration. : [TechCrunch](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)
+- AdvancedMD takes healthcare software used by 65,000 providers offline over a security concern : [TechCrunch](https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/)
+- Gemini Helium : [Hacker News](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+- Making Firecracker deterministic : [Hacker News](https://trigger.dev/blog/deterministic-firecracker-vms)
+- Anthropic's Rattle language : [Hacker News](https://github.com/anthropics/rattle)
+- GitLab.com now supports post-quantum SSH keys : [Hacker News](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/)
+- The missing IBM slides : [Hacker News](https://mylesmarino.com/posts/ibm)
+- What happened to 3dfx : [Hacker News](https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/)
+- PureDarwin 2026.12: a fresh start : [Hacker News](https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html)
+- The wastefulness of tech : [Hacker News](https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/)
+- Lisperati 1000 DIY handheld computer : [Hacker News](https://github.com/drcode/lisperati-1000-diy)
+- Former employees say OpenAI and Anthropic prioritized winning over safety : [Hacker News](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety)
+
 ## 2026-12-18
 
 - Mistral unveils two new models : [Hacker News](https://mistral.ai/news/mistral-5/), [TechCrunch](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/)
