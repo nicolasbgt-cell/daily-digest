@@ -2,6 +2,29 @@
 
 Each day, the bot will add here the titles of the topics it covered, with links to their original sources, the most recent at the top.
 
+## 2026-12-20
+
+- Opus 5.5 refuses to work on “biology-adjacent” code : [Hacker News](https://news.ycombinator.com/item?id=50968353)
+- Don't pay Claude API rates : [Hacker News](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
+- AMD's Venice SoC: navigating the data canals : [Hacker News](https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data)
+- What code looks like when you're blind : [Hacker News](https://quin.fyi/posts/what-code-looks-like.html)
+- Notes from the AI summit : [Hacker News](https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm)
+- ESP-DECT, a DECT base station on a $5 ESP32-S3 with no DECT chip : [Hacker News](https://github.com/gianklug/esp-dect)
+- FLAME: a modified LAME MP3 encoder : [Hacker News](https://github.com/marcoarment/flame)
+- 1Password stops using Linux devices after a fake job interview led to a breach : [Hacker News](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662)
+- Is Anthropic restricting AI research for safety, or to kneecap its competitors? : [TechCrunch](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)
+- The Xteink X4 Classic is a great mini-reader, but not really distraction-free : [TechCrunch](https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/)
+- TypeScript's new Content Mapper API is a big deal : [Hacker News](https://colinhacks.com/essays/typescript-content-mappers)
+- Supergif: rethinking GIF compression 38 years later : [Hacker News](https://github.com/jordanful/supergif)
+- Replicas halved p99 for my vector search; shards didn't : [Hacker News](https://philipychen.com/writing/replicate-vs-shard/)
+- Crédit Mutuel Arkéa hack damage estimated at 220 million euros, more than double the initial estimate : [Le Figaro](https://www.lefigaro.fr/societes/un-braquage-d-un-genre-nouveau-le-prejudice-du-piratage-de-credit-mutuel-arkea-estime-a-220-millions-d-euros-plus-du-double-de-l-estimation-initiale-20261220)
+- Block Anthropic traffic from your websites : [Hacker News](https://github.com/LEXUGE/robotic)
+- We still need to memorise : [Hacker News](https://www.dcaulfield.com/memorisation-chatgpt)
+- Tiny camera with lidar and SLAM for drones and robots : [Hacker News](https://mightycamera.com/pro)
+- At 20, he uses AI to reconstruct shredded documents from the Epstein case : [Le Figaro](https://www.lefigaro.fr/international/a-la-fois-genial-excitant-et-carrement-effrayant-a-20-ans-il-reconstitue-grace-a-l-ia-des-documents-dechiquetes-de-l-affaire-epstein-20261220)
+- 40C3 schedule calendar : [Hacker News](https://fahrplan.events.ccc.de/congress/2026/fahrplan/)
+- What RLHF and human-in-the-loop mean : [Hacker News](https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean)
+
 ## 2026-12-19
 
 - Expanding safeguards on AI research : [Hacker News](https://www.anthropic.com/news/expanding-safeguards-ai-research)
