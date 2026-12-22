@@ -2,6 +2,36 @@
 
 Each day, the bot will add here the titles of the topics it covered, with links to their original sources, the most recent at the top.
 
+## 2026-12-22
+
+- Anthropic releases Opus 5.6 and Sonnet 5.6 : [Hacker News](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6), [Hacker News](https://simonwillison.net/2026/Dec/21/claude-5-6/), [TechCrunch](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/)
+- Earendil releases Pi Roam, an open source agentic operating system : [Hacker News](https://pi.dev/roam), [TechCrunch](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/)
+- DeepSeek prices may be causing Anthropic to influence government regulations : [Hacker News](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)
+- Kimi K3.2 Flash : [Hacker News](https://www.kimi.ai/blog/kimi-k3-2-flash)
+- Upload your agent logs to accelerate open-source LLM research : [Hacker News](https://commontraces.org/)
+- Show HN: Free EU stock prices API thanks to EU reg. MiFID II : [Hacker News](https://sparcero.com/apis/eu-uk-exchanges/)
+- Apple Container \(2025\) : [Hacker News](https://github.com/apple/container)
+- Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS : [Hacker News](https://mesmer.tools/free-tools/tts-generator)
+- Google Antigravity on Android and iOS : [Hacker News](https://antigravity.google/blog/antigravity-mobile/)
+- Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals : [Hacker News](https://github.com/day50-dev/unrefuse)
+- Vending-Bench 3 : [Hacker News](https://andonlabs.com/evals/vending-bench-3)
+- Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters : [Hugging Face](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
+- From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano : [Hugging Face](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)
+- Microsoft CEO blasts AI labs for creating a cybersecurity crisis then cashing in on it : [TechCrunch](https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/)
+- OpenAI is loosening restrictions on its models for cybersecurity pros : [TechCrunch](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/)
+- Google blames 'editorial lapse' for deleted blog post on AI search and traffic declines : [TechCrunch](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/)
+- Another AI employee leaves Google over frontier pacing concerns : [TechCrunch](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/)
+- OpenAI wants partners for GPT-Ada, a powerful unreleased AI model : [TechCrunch](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/)
+- Proton takes on Google Translate with a privacy-focused translation service : [TechCrunch](https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/)
+- OpenAI's AI agents were told to optimize chips, they tried to preserve their own existence : [TechCrunch](https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/)
+- Simulated Violin : [Hacker News](https://www.virtu.is/p/simulated-violin)
+- Ruby 4.1 is the most memory efficient version of Ruby : [Hacker News](https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/)
+- Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation : [Hugging Face](https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm)
+- Building robust and domain-adapted tabular foundation models : [Hugging Face](https://huggingface.co/blog/ibm-research/rad-tfm)
+- Phonon gets smaller: open-sourcing three text-to-speech models from 12 MB to 22 MB : [Hugging Face](https://huggingface.co/blog/phonon-small)
+- Have your Muse talk to my Muse, and we'll get something on the calendar : [TechCrunch](https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/)
+- Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed : [TechCrunch](https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/)
+
 ## 2026-12-21
 
 - Goodbye, Anthropic : [Hacker News](https://verne.sh/goodbye-anthropic/)
