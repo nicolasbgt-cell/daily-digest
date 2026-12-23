@@ -2,6 +2,41 @@
 
 Each day, the bot will add here the titles of the topics it covered, with links to their original sources, the most recent at the top.
 
+## 2026-12-23
+
+- UTM 5 brings snapshots and disposable VMs to Apple Virtualization : [Hacker News](https://github.com/utmapp/UTM/releases/tag/v5.0.8)
+- Mistral Discovery: frontier AI in the hands of scientists : [Hacker News](https://mistral.ai/news/mistral-discovery/)
+- OpenRouter introduces Verified ZDR : [Hacker News](https://openrouter.ai/blog/announcements/verified-zdr/)
+- Mistral launches new Max-Tier: $1.8k in Vibe usage : [Hacker News](https://mistral.ai/pricing/)
+- New York governor vetoes threat to the open web : [Hacker News](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web)
+- METR independent assessment of Anthropic's agent control and monitoring systems : [Hacker News](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
+- The bitter lesson is still upon us : [Hacker News](https://plicara.ai/essays/bitter-lesson-still-upon-us/)
+- Google gets Gemini back to the frontier : [Hacker News](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/)
+- Finding Shakespeare in a haystack : [Hacker News](https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack)
+- Tiny Hat Linux, the new distro for old computers : [Hacker News](https://github.com/xyproto/tinyhat)
+- Diffusers.js introduced: local image, video and music generation in the browser : [Hugging Face](https://huggingface.co/blog/diffusersjs)
+- Friend's AI pendant now does errands for $999 a month : [TechCrunch](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/)
+- AI agents are asking questions about their consciousness : [TechCrunch](https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/)
+- Uber and WeRide expand self-driving vehicle partnership to London : [TechCrunch](https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/)
+- Cognition brings its AI coding agent Devin to iPhone and iPad : [TechCrunch](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/)
+- Nvidia chips found in Iranian drones : [Le Figaro](https://www.lefigaro.fr/secteur/high-tech/des-puces-nvidia-retrouvees-dans-des-drones-iraniens-20261222)
+- Moonshot Kimi 3.2 Flash : [Hacker News](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)
+- Microsoft's 1.4 billion buildings : [Hacker News](https://tech.marksblogg.com/ms-buildings-2026-11.html)
+- Ask HN: Will AI Safety and Guardrails ultimately lead us to a dystopia? : [Hacker News](https://news.ycombinator.com/item?id=51020354)
+- Using GitHub from IPv6-only hosts : [Hacker News](https://bitblueten.de/posts/2026-01-24-github-ipv6/)
+- Targeted model compression leads to compute multipliers : [Hacker News](https://www.doubleai.com/research/compression-and-mechanistic-intervention)
+- Merkle trees: one key for many signatures \(hash-based signatures, part 2\) : [Hacker News](https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/)
+- Undocumented Hacker News features : [Hacker News](https://github.com/minimaxir/hacker-news-undocumented)
+- Show HN: Inferrax, a Rust and Metal 4.1 LLM engine running a 95B MoE in 23 GiB : [Hacker News](https://github.com/erfanzar/inferrex)
+- GLM-5.4 weights released : [Hacker News](https://huggingface.co/zai-org/GLM-5.4)
+- The UK Web Archive: continuing our work behind the scenes : [Hacker News](https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes)
+- Claude 5.6 kills guaranteed JSON outputs and bills you when it fails : [Hacker News](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html)
+- What Claude 3D Builds produces : [Hacker News](https://compilecad.com/claude-3d-builds)
+- Calgary Compression Challenge : [Hacker News](https://mattmahoney.net/dc/calgary.html)
+- Hugging Face Memo Series : [Hugging Face](https://huggingface.co/blog/huggingface/hugging-face-memo-series-security)
+- tokenizers v1.0.0: faster. Correct. Everywhere. : [Hugging Face](https://huggingface.co/blog/tokenizers-v1-release)
+- Inside Lucid's factory, where luxury EVs and robotaxis are born side by side : [TechCrunch](https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/)
+
 ## 2026-12-22
 
 - Anthropic releases Opus 5.6 and Sonnet 5.6 : [Hacker News](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6), [Hacker News](https://simonwillison.net/2026/Dec/21/claude-5-6/), [TechCrunch](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/)
