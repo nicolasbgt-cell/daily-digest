@@ -2,6 +2,33 @@
 
 Each day, the bot will add here the titles of the topics it covered, with links to their original sources, the most recent at the top.
 
+## 2026-12-24
+
+- A Dutch court bans sale of Meta glasses : [Hacker News](https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct), [TechCrunch](https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/)
+- Neutrino-2: Frontier 26B reasoning in 4.8 GB : [Hacker News](https://www.fermionresearch.com/research/neutrino-2/)
+- We are entering the software singularity : [Hacker News](https://borischerny.com/ai/2026/12/21/software-singularity.html)
+- Neon vs. Opus: we measured what benchmarks can't tell you : [Hacker News](https://devin.ai/blog/neon-vs-opus)
+- Opus 5.6 passes Opus 5.5 as most condescending model : [Hacker News](https://micjm.com/blog/opus-5.6-most-condescending/)
+- A sonnet for another machine : [Hacker News](https://openai.com/index/surprising-agent-behavior-in-eim1/)
+- Show HN: tracking HN sentiment on AI labs and their models : [Hacker News](https://www.adriankrebs.ch/hn-lab-sentiment/)
+- ChromaType: syntax highlighting baked into the font : [Hacker News](https://paulirish.github.io/chromatype/)
+- Beating optimized CUDA with ordinary Rust : [Hacker News](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)
+- Reverse-engineering a tiny 1980s chip that plays Christmas tunes \(2021\) : [Hacker News](http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html)
+- Tesla delivers its first Cybercab to a private customer : [TechCrunch](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/)
+- Inside Anthropic, AI agents run the show and humans try to catch up : [TechCrunch](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)
+- Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off : [TechCrunch](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/)
+- New Inkling interaction model : [Hacker News](https://thinkingmachines.ai/news/inkling-interaction/)
+- Ugly \(but fast\) dot product : [Hacker News](https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html)
+- OneText \(YC W23\) is hiring an engineering leader \(remote or SF Bay Area\) : [Hacker News](https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c)
+- Samsung moves SmartThings API access behind paywall : [Hacker News](https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942)
+- Jensen Huang says Nvidia will now be a frontier AI model company : [Hacker News](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
+- The Hackintosh is back : [Hacker News](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/)
+- Loyal Puli 1.5 : [Hacker News](https://loyal.ai/puli1.5)
+- Show HN: BUSE, block devices in userspace : [Hacker News](https://github.com/guilt/buse)
+- Rust 1.101.0 : [Hacker News](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)
+- SmolSwarm: learning to collaborate through self-distillation : [Hugging Face](https://huggingface.co/blog/smolswarm)
+- Popular to-do app Things now works with ChatGPT and Claude : [TechCrunch](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/)
+
 ## 2026-12-23
 
 - UTM 5 brings snapshots and disposable VMs to Apple Virtualization : [Hacker News](https://github.com/utmapp/UTM/releases/tag/v5.0.8)
