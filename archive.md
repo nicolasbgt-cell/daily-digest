@@ -2,6 +2,34 @@
 
 Each day, the bot will add here the titles of the topics it covered, with links to their original sources, the most recent at the top.
 
+## 2026-12-25
+
+- What's New in Ruby 4.1 : [Hacker News](https://nithinbekal.com/posts/ruby-4-1/), [Hacker News](https://codewithrails.com/blog/ruby-4-1-whats-new/)
+- Backdoor in anacron : [Hacker News](https://www.openwall.com/lists/oss-security/2026/12/24/12), [Hacker News](https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/)
+- Open-source AI backers organize for a Washington fight : [Hacker News](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
+- Getting Started with Open Models : [Hacker News](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)
+- A full 0-click AirDrop chain from a TLS bug : [Hacker News](https://calif.io/research/airdrop)
+- Broadcom WPS RCE exploit for the Askey RTF3505VW \(Movistar\) : [Hacker News](https://github.com/Ionavel/WPSplinter-askey)
+- Adding segmentation and text-free pointing to vLLM for Molmo 3 : [Hugging Face](https://huggingface.co/blog/allenai/molmo3-vllm)
+- Granite Switch 4.1.2: augmenting frontier models with Granite Switch : [Hugging Face](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2)
+- Mapping the AI evaluation ecosystem: expertise, access and openness : [Hugging Face](https://huggingface.co/blog/mapping-evaluation-ecosystem)
+- In defense of OpenAI's anti-capitalist poet AI agents : [TechCrunch](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)
+- Maven Pet tracks your dog's vitals so you can discuss them with AI : [TechCrunch](https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/)
+- Why tech made us feel insane this year : [TechCrunch](https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/)
+- Evenlab, a new color space : [Hacker News](https://meetevenlab.vercel.app/)
+- CollectWise \(YC F24\) is hiring : [Hacker News](https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure)
+- Online fine payments suspended after cyberattack : [Hacker News](https://hol.org/blog/france-antai-amendes-fine-payment-suspended)
+- Trying Nuance Audio's glasses : [Hacker News](https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html)
+- Found a backdoor on my NixOS laptop : [Hacker News](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793)
+- The Grug Brained Developer : [Hacker News](https://grugbrain.dev/)
+- Ruby 4.1.0 released : [Hacker News](https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/)
+- The Grug Brained AI-Developer: an LLM appendix : [Hacker News](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a)
+- KFC Japan breach exposes up to 17.45M app accounts : [Hacker News](https://japan.kfc.co.jp/news_release/8208)
+- Coinbase hack: over $80M stolen : [Hacker News](https://crypto.news/coinbase-confirms-corporate-funds-theft/)
+- The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level : [Hugging Face](https://huggingface.co/blog/qwen4-harness-adapters)
+- Swarms, solos, message boards and Artifactory: when does it help to let a swarm talk? : [Hugging Face](https://huggingface.co/blog/training-swarms-part-2)
+- Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets : [Hugging Face](https://huggingface.co/blog/hf-s3ream)
+
 ## 2026-12-24
 
 - A Dutch court bans sale of Meta glasses : [Hacker News](https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct), [TechCrunch](https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/)
