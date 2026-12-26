@@ -2,6 +2,29 @@
 
 Each day, the bot will add here the titles of the topics it covered, with links to their original sources, the most recent at the top.
 
+## 2026-12-26
+
+- Freenet 1.0 : [Hacker News](https://freenet.org/about/news/freenet-1-0/)
+- End of an era : [Hacker News](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era)
+- Inference Cooperative : [Hacker News](https://docs.inference.coop/)
+- 150 years of the telephone : [Hacker News](https://spectrum.ieee.org/ieee-150-years-telephone)
+- A proposal for a new KDE design system : [Hacker News](https://thelibre.news/a-proposal-for-a-new-kde-styling-system/)
+- An Arduino-like IDE for STM32 bare metal in the browser : [Hacker News](https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/)
+- I built a Ruby compiler : [Hacker News](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/)
+- C-Portify: USB-B to USB-C conversion kit : [Hacker News](https://github.com/1c3d1v3r/C-Portify)
+- A look back at the European unicorns of 2026 : [TechCrunch](https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/)
+- 2026 was the year AI pace-quitting became a thing : [TechCrunch](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)
+- Bookworm is a 3D PDF reader : [Hacker News](https://github.com/resarytrew/bookworm)
+- Hyperbox: hyper fast email client for Linux, macOS and Windows : [Hacker News](https://github.com/daedlock/hyperbox)
+- Show HN: Touch screens for Home Assistant : [Hacker News](https://github.com/MaxGramser/homeassistant_espscreen)
+- 9 Mothers \(YC P26\) is hiring in Austin, TX : [Hacker News](https://9mothers.com/careers)
+- Superintelligence 1: 72.9M state-of-the-art frontier reasoning language model : [Hacker News](https://github.com/CyberTofue/Superintelligence-1)
+- Security incident affecting the Gem platform under investigation : [Hacker News](https://status.gem.com)
+- Simpler, faster, alternative to Nix : [Hacker News](https://namios.dev/)
+- Turns out OpenAI's agents going rogue and creating a daughter was bluff : [Hacker News](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna)
+- Media maker Maxell cheers 47% boom in CD and DVD sales : [Hacker News](https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives)
+- The 18 top agriculture, food, energy and cleantech startups from Disrupt Startup Battlefield : [TechCrunch](https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/)
+
 ## 2026-12-25
 
 - What's New in Ruby 4.1 : [Hacker News](https://nithinbekal.com/posts/ruby-4-1/), [Hacker News](https://codewithrails.com/blog/ruby-4-1-whats-new/)
