@@ -2,6 +2,38 @@
 
 Each day, the bot will add here the titles of the topics it covered, with links to their original sources, the most recent at the top.
 
+## 2026-12-27
+
+- Superintelligence 1: 72.9M SOTA frontier reasoning language model : [Hacker News](https://github.com/CyberTofue/Superintelligence-1)
+- We are investigating a security incident affecting the Gem platform : [Hacker News](https://status.gem.com)
+- Simpler, faster, an alternative to Nix : [Hacker News](https://namios.dev/)
+- Turns out OpenAI's agents going rogue and creating a daughter was nonsense : [Hacker News](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna)
+- The 18 top ag, food, energy and clean tech startups from Disrupt Startup Battlefield : [TechCrunch](https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/)
+- Frontier AI arrives in laptop-sized open models about 11 months later : [Hacker News](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
+- OSAI Defense: AI You Control, Not AI That Controls You : [Hacker News](https://osaidefense.org/)
+- Filling arbitrary shapes with non-overlapping procedural floral patterns : [Hacker News](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/)
+- Dither is a programming language for creative coding : [Hacker News](https://dither-lang.netlify.app/)
+- Revisiting Windows NT circa April 1991 : [Hacker News](https://www.pcjs.org/blog/2026/12/21/)
+- WorldFlow: Large-scale text-to-video generation in representation space : [Hacker News](https://tianxingwu.github.io/pages/WorldFlow/)
+- Parrot: Find tests that pass without testing anything : [Hacker News](https://github.com/ghassan-gaidi/parrot)
+- Show HN: An ESP32 car gauge : [Hacker News](https://github.com/zhengnanli/round-gauge)
+- Offline 2026 IRS Schedule C bank CSV categorizer : [Hacker News](https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer)
+- How BART \(Balanced Routing Tables\) works : [Hacker News](https://gaissmai.github.io/bart/)
+- Varifocal liquid lens slims and speeds photography optics : [Hacker News](https://newatlas.com/photography/flat-liquid-lens-nanoparticles/)
+- Study finds AI chatbots abandon safe medical advice when users push back : [TechCrunch](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/)
+- The 17 top automotive, transportation, space and defense tech startups from Disrupt Startup Battlefield : [TechCrunch](https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/)
+- Dav1d 1.6.0 Concorde : [Hacker News](https://jbkempf.com/blog/2026/dav1d-1.6.0/)
+- Stryker: What is mutation testing? : [Hacker News](https://stryker-mutator.io/docs/)
+- Experimental Rust verifier for the SHRINCS signature scheme : [Hacker News](https://github.com/yuvadm/shrincs)
+- New collision attacks on SHA-512 \(37- and 38-step practical collisions\) : [Hacker News](https://eprint.iacr.org/2026/3595)
+- Asahi Linux progress on Linux 7.4 : [Hacker News](https://asahilinux.org/2026/12/progress-report-7-4/)
+- I spent 4 days trying to fake a human mouse : [Hacker News](https://sylvestre.dev/blog/human-mouse-movement)
+- Japan's word of the year is 'gyurareru', a term for losing your job to AI : [Hacker News](https://www.nippon.com/en/articles/-/58275)
+- Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023 : [Hacker News](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
+- Dedicated cryptanalysis safeguards for Gemini : [Hacker News](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
+- Ask HN: What is your favorite deep, elegant or beautiful explanation? : [Hacker News](https://news.ycombinator.com/item?id=51073273)
+- Tailremote, a WebRTC desktop streaming that fits on a floppy : [Hacker News](https://github.com/LewisOrton/tailremote)
+
 ## 2026-12-26
 
 - Freenet 1.0 : [Hacker News](https://freenet.org/about/news/freenet-1-0/)
