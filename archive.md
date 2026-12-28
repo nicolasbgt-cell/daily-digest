@@ -2,6 +2,32 @@
 
 Each day, the bot will add here the titles of the topics it covered, with links to their original sources, the most recent at the top.
 
+## 2026-12-28
+
+- M4 Max on Linux: up to 2.8× the battery life : [Hacker News](https://axxzywastaken.github.io/aurora-feed/)
+- University of Arizona systems down after a cybersecurity incident : [Hacker News](https://it.arizona.edu/incident)
+- Pulling up the ladder, locking down the future : [Hacker News](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
+- AI in 2050: Three obsessions and a utopia : [Hacker News](https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/)
+- FM radio cartridge for Game Boy : [Hacker News](https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html)
+- JSON Huang: an algorithm for parsing JSON on GPUs : [Hacker News](http://chunkofcoal.com/posts/gpu-json/)
+- My little software factory : [Hacker News](https://obryant.dev/p/little-software-factory/)
+- Researchers use RH lean formalization to surpass Qwen's math abilities : [Hacker News](https://arxiv.org/abs/2612.32252)
+- Running neural networks in Super Mario Bros. via arbitrary code execution : [Hacker News](https://echo.ls/smb1-ace/)
+- Google says it is adding guardrails to prevent Gemini from weakening cryptography : [TechCrunch](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/)
+- Asia-Pacific ends 2026 on high cyber alert : [TechCrunch](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/)
+- I'm exhausted : [Hacker News](https://news.ycombinator.com/item?id=51083345)
+- Joining Thinking Machines : [Hacker News](https://www.andyrdt.com/posts/joining-thinking-machines)
+- Playing chess with Astra and Fable : [Hacker News](https://alexandershov.github.io/playing-chess-with-astra-and-fable/)
+- My most ambitious Christmas present runs on a 13-year-old Kindle : [Hacker News](https://fabian-kuebler.com/posts/ambitious-christmas-present/)
+- Fsend – computer-to-computer file transfer : [Hacker News](https://github.com/polius/fsend)
+- Insecure RSA keys in China's passport-issuing certificates : [Hacker News](https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html)
+- Using Codex for echolocation on a Pixel 8 : [Hacker News](https://corlin.io/echo-orbit)
+- OpenSSH 10.7 released : [Hacker News](https://www.openssh.org/releasenotes.html)
+- A SpaceX odyssey: hacking the Starlink user terminal : [Hacker News](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/)
+- Yann LeCun: “Give me one example where you think I was wrong.” : [Hacker News](https://yann.ml/)
+- FastAPI now supports MCP \(powered by FastMCP\) : [Hacker News](https://fastapi.tiangolo.com/tutorial/mcp/)
+- The 20 top cybersecurity, government, legal and regulatory startups from the Disrupt Startup Battlefield : [TechCrunch](https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/)
+
 ## 2026-12-27
 
 - Superintelligence 1: 72.9M SOTA frontier reasoning language model : [Hacker News](https://github.com/CyberTofue/Superintelligence-1)
