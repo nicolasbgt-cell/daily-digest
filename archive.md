@@ -2,6 +2,37 @@
 
 Each day, the bot will add here the titles of the topics it covered, with links to their original sources, the most recent at the top.
 
+## 2026-12-29
+
+- Removal of a covert device check from Claude : [Hacker News](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude), [Hacker News](https://github.com/LayoutXML/Umber-Finch-check)
+- Grace period for paying online fines after suspected cyberattack : [Le Figaro](https://www.lefigaro.fr/conjoncture/bercy-accorde-un-delai-de-tolerance-pour-payer-les-amendes-en-ligne-apres-une-suspicion-de-cyberattaque-20261229)
+- rm -rf /usr \(2011\) : [Hacker News](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123)
+- Claymation with Three.js : [Hacker News](https://github.com/fournarin/claymation)
+- Humane : [Hacker News](https://www.yanirnulman.com/humane)
+- OpenRouter for uncensored models : [Hacker News](https://openuncensored.com)
+- The mind of a DeepSeek engineer : [Hacker News](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)
+- NetBSD: the operating system that refuses to retire : [Hacker News](https://yespress.io/netbsd)
+- Major breach of Ansible's official registry : [Hacker News](https://lava.security/blog/ansible-galaxy-compromise)
+- Recovery of the original Morris Worm source code after 38 years : [Hacker News](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm)
+- Time to stop using Claude : [Hacker News](https://de-claude.net/)
+- Gratitude in the time of private equity : [Hacker News](https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/)
+- Linux man-pages no longer maintained due to lack of funding : [Hacker News](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)
+- AI's gift to workers in 2027 could be more security holes to patch : [TechCrunch](https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/)
+- Can a word-guessing game keep AI under control? : [TechCrunch](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)
+- Show HN: gpucc, an experimental fully GPU-based C compiler : [Hacker News](https://github.com/kklemon/gpucc)
+- Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters : [Hugging Face](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
+- From prompt to action: agentic control of Microduck in Isaac Sim and Jetson Orin Nano : [Hugging Face](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)
+- Sony updates PlayStation privacy policy with AI rules users can't opt out of : [Hacker News](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html)
+- The times the US military tried to shoot down the planet Venus : [Hacker News](https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html)
+- ReBIOS: get legacy BIOS back on UEFI-only systems : [Hacker News](https://github.com/ReBIOS-Project/ReBIOS)
+- Show HN: Kanti TTS, a 254KB CPU-only open-source neural TTS model : [Hacker News](https://kantiai.com/)
+- Taming reward seeking in Inkling 2 Small and Mini : [Hacker News](https://thinkingmachines.ai/blog/taming-reward-seeking/)
+- Be careful, you cannot trust vibe coded projects even if they are open source : [Hacker News](https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html)
+- PocketNT: run Windows on ARM64 programs natively on Android : [Hacker News](https://github.com/everettjf/PocketNT)
+- Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation : [Hugging Face](https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm)
+- Building robust and domain-adapted tabular foundation models : [Hugging Face](https://huggingface.co/blog/ibm-research/rad-tfm)
+- Phonon gets smaller: open-sourcing three text-to-speech models from 12 MB to 22 MB : [Hugging Face](https://huggingface.co/blog/phonon-small)
+
 ## 2026-12-28
 
 - M4 Max on Linux: up to 2.8× the battery life : [Hacker News](https://axxzywastaken.github.io/aurora-feed/)
