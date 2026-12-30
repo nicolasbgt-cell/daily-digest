@@ -2,6 +2,38 @@
 
 Each day, the bot will add here the titles of the topics it covered, with links to their original sources, the most recent at the top.
 
+## 2026-12-30
+
+- The websites of the National Assembly and legislative elections hacked : [Le Figaro](https://www.lefigaro.fr/politique/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates-20261230), [Libération](https://www.liberation.fr/politique/le-site-de-lassemblee-nationale-vise-par-une-cyberattaque-quelques-jours-apres-celui-du-fisc-20261230_TQNMMS76YNBXLEQ7VF7ZRQTOKU/)
+- Cyberattacks: Sébastien Lecornu to order his ministers to speed up securing the state's IT systems : [Libération](https://www.liberation.fr/economie/economie-numerique/cyberattaques-lecornu-previent-quil-va-falloir-accepter-des-interruptions-temporaires-de-services-de-letat-20261230_EMFJOWPNRJBW7FERBW25ARW2UE/), [Le Figaro](https://www.lefigaro.fr/secteur/high-tech/cyberattaques-sebastien-lecornu-va-sommer-ses-ministres-d-accelerer-la-securisation-des-systemes-informatiques-de-l-etat-20261230)
+- The Antai online fine payment service reopened after a cyberattack : [Libération](https://www.liberation.fr/economie/apres-une-cyberattaque-le-service-de-paiement-des-amendes-en-ligne-de-nouveau-operationnel-20261230_YNZLCUKEWFFLLLMNSG3MFEKDFI/), [Le Figaro](https://www.lefigaro.fr/conjoncture/le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-apres-une-cyberattaque-20261230)
+- Meta AI chief Alexandr Wang apologizes after calling humans « backward » : [Libération](https://www.liberation.fr/international/amerique/chez-meta-le-patron-de-la-branche-ia-qualifie-les-humains-dattardes-qui-seront-remplaces-par-lia-20261230_3WFIUTT7CFAZJK6AUXEKNOIUVU/)
+- Google victim of theft of manufacturing secrets for its Gemini 4 AI models : [Libération](https://www.liberation.fr/economie/economie-numerique/cadeau-de-noel-empoisonne-pour-google-un-pirate-derobe-des-secrets-de-fabrication-de-son-ia-gemini-20261230_TIFBIGDFMZBHRNHISPEN65QBRM/)
+- A 26-year-old glibc bug gives root without a password : [Hacker News](https://wakefield.co/research/glibc-local-privilege-escalation)
+- Happy 17th birthday to Krebsonsecurity.com : [Hacker News](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)
+- Beating neural nets with code : [Hacker News](https://trinkle23897.github.io/beating-neural-nets/)
+- The next wave of software innovation will come from removing layers : [Hacker News](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers)
+- ConfusedTCP: remote Linux kernel memory corruption in the default configuration : [Hacker News](https://www.openwall.com/lists/oss-security/2026/12/29/9)
+- A £6 radar motion sensor detects people through a closed door : [Hacker News](https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/)
+- We have forgotten that privacy is a means, not a goal \[video\] : [Hacker News](https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal)
+- Introducing Diffusers.js: local image, video and music generation in your browser : [Hugging Face](https://huggingface.co/blog/diffusersjs)
+- Meta has been selling a reassuring story about AI, but privately its chief AI officer paints a different picture : [TechCrunch](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/)
+- Our favorite scoops of 2026 : [TechCrunch](https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/)
+- XPeng CEO says humanoid robots could become more profitable than its cars : [TechCrunch](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/)
+- SpaceX made Future Ventures' investors a lot of money. Now they want more. : [TechCrunch](https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/)
+- Nvidia's biggest startup bets since 2023, from AI labs to robots : [TechCrunch](https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/)
+- AI will get cheaper to use, but pricier to build, in 2027 : [TechCrunch](https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/)
+- Thirty-five million property owners may have been hacked after the cyberattack on the land registry services : [Le Figaro](https://www.lefigaro.fr/secteur/high-tech/trente-cinq-millions-de-proprietaires-pourraient-avoir-ete-pirates-apres-la-cyberattaque-des-services-du-cadastre-20261229)
+- A fast, formally verified and trustworthy Wasm compiler : [Hacker News](https://arxiv.org/abs/2612.42643)
+- Show HN: Websites that closed for the holidays for security reasons : [Hacker News](https://www.adriankrebs.ch/blog/holiday-shutdowns/)
+- ARMing Java: digging into an obscure hardware JVM : [Hacker News](https://fractalfir.github.io/generated_html/jazelle.html)
+- Fingerprinting the terminally online: lies, damned lies and TERM=xterm-256color \[video\] : [Hacker News](https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color)
+- SectorC: a C compiler that fits in the 512-byte boot sector : [Hacker News](https://github.com/xorvoid/sectorc)
+- Hugging Face Memo Series : [Hugging Face](https://huggingface.co/blog/huggingface/hugging-face-memo-series-security)
+- tokenizers v1.0.0: faster, correct, everywhere : [Hugging Face](https://huggingface.co/blog/tokenizers-v1-release)
+- Cyberattacks: investigation underway after the hack affecting Canal\+, Nice airport and the Seine-Saint-Denis department : [Libération](https://www.liberation.fr/societe/police-justice/cyberattaques-en-series-canal-informe-a-son-tour-ses-clients-dune-possible-fuite-de-donnees-20261229_ISUH233CPJGNLHIKSVMVZS2L3I/)
+- How to make the AI pop-ups in your Google Docs go away : [TechCrunch](https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/)
+
 ## 2026-12-29
 
 - Removal of a covert device check from Claude : [Hacker News](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude), [Hacker News](https://github.com/LayoutXML/Umber-Finch-check)
