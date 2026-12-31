@@ -2,6 +2,39 @@
 
 Each day, the bot will add here the titles of the topics it covered, with links to their original sources, the most recent at the top.
 
+## 2026-12-31
+
+- Tax administration: tax website closed until January 4 as a precaution : [Le Figaro](https://www.lefigaro.fr/secteur/high-tech/cyberattaques-le-site-des-impots-mis-hors-ligne-par-precaution-jusqu-au-matin-du-lundi-4-janvier-20261231)
+- Ladybird is now available for Windows : [Hacker News](https://ladybird.org/posts/windows-alpha/)
+- How LLMs work, an intuitive and visual guide : [Hacker News](https://www.jonathanlhuang.com/llms/)
+- Shrooms.md – recreational drugs for your agent : [Hacker News](https://github.com/xraymemory/shrooms.md)
+- Down the USB-C rabbit hole : [Hacker News](https://chuck.is/usb-c/)
+- Why I love Julia : [Hacker News](https://blog.ofdisorder.de/blogs/006.html)
+- Running Windows NT on a PlayStation 2 : [Hacker News](https://rgsilva.com/blog/ps2-nt/)
+- A lightweight and fast UDP to TCP obfuscator in Rust : [Hacker News](https://github.com/dndx/phantun)
+- RSS is the modern web at a more sensible pace : [Hacker News](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
+- What's Under VLC's Santa Hat? : [Hacker News](https://priyavr.at/blog/vlc-santa-hat/)
+- The worst hacks, breaches, and cyberattacks of 2026 : [TechCrunch](https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/)
+- Claude Sift Beacon Evidence : [Hacker News](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
+- WhatsApp's metadata collection undermines end-to-end encryption : [Hacker News](https://symbolic.software/blog/2026-12-30-whatsapp/)
+- ARTEX attacks and how to stop them : [Hacker News](https://stopartex.com/ttps)
+- Picgrep: ripgrep for images, with cat\{2\} on sofa -dog, OCR, CLIP : [Hacker News](https://github.com/sunmodza/picgrep)
+- Omnifixo: a different design approach to "Helping Hands" for soldering : [Hacker News](https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering)
+- Tell HN: Happy New Year : [Hacker News](https://news.ycombinator.com/item?id=51130763)
+- Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate : [Hacker News](https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite)
+- Performance Prompts : [Hacker News](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html)
+- I just stole $960 from the lemmy.1095.me spambots : [Hacker News](https://fedia.io/m/fediverse@lemmy.world/t/4716636)
+- Dark Magic with Matrix : [Hacker News](https://www.nijho.lt/post/dark-magic-with-matrix/)
+- AI: Anthropic resisted a cyberattack, says CEO Dario Amodei, after code theft at Google : [Le Figaro](https://www.lefigaro.fr/secteur/high-tech/ia-anthropic-a-resiste-a-une-cyberattaque-affirme-son-patron-dario-amodei-apres-le-vol-de-code-chez-google-20261231)
+- ChatGPT Desktop uploads local code with training and analytics off : [Hacker News](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
+- "Good Enough" local inference on Mac : [Hacker News](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/)
+- JD.com to train 100,000 engineers to run robots remotely : [Hacker News](https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/)
+- Researcher uses an iPhone camera and AI to reconstruct sound from a vinyl record : [Hacker News](https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/)
+- Maybe we're all a bit liable? : [Hacker News](https://leejo.github.io/2026/12/31/liability/)
+- 9,502 programming languages in one self-reproducing loop : [Hacker News](https://ghuntley.com/quine/)
+- Goodbye EC-256 : [Hacker News](https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256)
+- SmolSwarm: learning to collaborate through self-distillation : [Hugging Face](https://huggingface.co/blog/smolswarm)
+
 ## 2026-12-30
 
 - The websites of the National Assembly and legislative elections hacked : [Le Figaro](https://www.lefigaro.fr/politique/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates-20261230), [Libération](https://www.liberation.fr/politique/le-site-de-lassemblee-nationale-vise-par-une-cyberattaque-quelques-jours-apres-celui-du-fisc-20261230_TQNMMS76YNBXLEQ7VF7ZRQTOKU/)
