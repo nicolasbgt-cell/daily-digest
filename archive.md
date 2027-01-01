@@ -2,6 +2,28 @@
 
 Each day, the bot will add here the titles of the topics it covered, with links to their original sources, the most recent at the top.
 
+## 2027-01-01
+
+- River-1-Base: an open-weight model with 2.66T parameters : [Hacker News](https://river.ai/river-1-base)
+- Grok 5 : [Hacker News](https://spacexsi.com/news/grok-5)
+- Agentic Resource Discovery 1.0 and Banyan: connecting agents to the world's open data : [Hugging Face](https://huggingface.co/blog/agentic-resource-discovery)
+- The government takes one more startup stake before 2027 : [TechCrunch](https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/)
+- AI comes up with math that even experts find strange : [TechCrunch](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)
+- The AI graveyard: a running list of projects and startups that didn't make it : [TechCrunch](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/)
+- The next wave of fusion power startups promises to be cheaper and faster : [TechCrunch](https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/)
+- Nearly 190 new unicorns were minted in 2026: here they are : [TechCrunch](https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/)
+- Codex Desktop sends raw Git diffs to analytics with analytics disabled : [Hacker News](https://github.com/openai/codex/issues/71902)
+- A toy phone sold on Amazon had a hidden program that sent texts : [Hacker News](https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home)
+- First year of Paseo, and what's next : [Hacker News](https://paseo.sh/blog/first-year-of-paseo)
+- Adding segmentation and text-free pointing to vLLM for Molmo 3 : [Hugging Face](https://huggingface.co/blog/allenai/molmo3-vllm)
+- Granite Switch 4.1.2: augmenting frontier models with Granite Switch : [Hugging Face](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2)
+- Mapping the AI evaluation ecosystem: expertise, access and openness : [Hugging Face](https://huggingface.co/blog/mapping-evaluation-ecosystem)
+- A Lisp interpreter in SQL \(2025\) : [Hacker News](https://explainextended.com/2025/12/31/happy-new-year-17/)
+- How not to release historic source code : [Hacker News](https://www.os2museum.com/wp/how-not-to-release-historic-source-code/)
+- Show HN: I built Manicule, a local-first typesetting studio : [Hacker News](https://vnymay.github.io/Manicule/)
+- Beating posits at their own game: Takum arithmetic : [Hacker News](https://arxiv.org/abs/2404.18603)
+- Alternative firmware for Oasis Mini sand tables : [Hacker News](https://thrl.ing/)
+
 ## 2026-12-31
 
 - Tax administration: tax website closed until January 4 as a precaution : [Le Figaro](https://www.lefigaro.fr/secteur/high-tech/cyberattaques-le-site-des-impots-mis-hors-ligne-par-precaution-jusqu-au-matin-du-lundi-4-janvier-20261231)
