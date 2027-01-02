@@ -2,6 +2,28 @@
 
 Each day, the bot will add here the titles of the topics it covered, with links to their original sources, the most recent at the top.
 
+## 2027-01-02
+
+- 2026 in LLMs: The year of tools in a loop : [Hacker News](https://simonwillison.net/2027/Jan/1/2026-in-llms/)
+- TRELLIS.3 : [Hacker News](https://microsoft.github.io/TRELLIS.3/)
+- 3D printing: How we print our own server parts : [Hacker News](https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/)
+- Vim flaw allows Linux, macOS command execution when opening files : [Hacker News](https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh)
+- Show HN: OoOpsie, out-of-order pipeline simulator and interactive explorer : [Hacker News](https://ooopsie.dev/)
+- Detecting speech without AI in just 18 KiB of C : [Hacker News](https://arxiv.org/abs/2612.49265)
+- The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level : [Hugging Face](https://huggingface.co/blog/qwen4-harness-adapters)
+- Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk? : [Hugging Face](https://huggingface.co/blog/training-swarms-part-2)
+- How to regain control of your feed if you're sticking with social media : [TechCrunch](https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/)
+- SPACs are back, and robot makers are lining up to use them : [TechCrunch](https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/)
+- Blood language: More sweat and tears than proper benchmarking : [Hacker News](https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1)
+- Maple Mono 8: open-source rounded monospace font with variable weight : [Hacker News](https://font.subf.dev/?v=8)
+- My 250-kilowatt home radar system : [Hacker News](https://beala.substack.com/p/my-250-kilowatt-home-radar-system)
+- Fonts can do what? : [Hacker News](https://techiavellian.com/fonts-can-do-what)
+- CoMaps release 2026.12.27: Indoor maps : [Hacker News](https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/)
+- Old Dell Optiplex running 27B model at 15 tps : [Hacker News](https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/)
+- Toronto Subway \(Typeface\) : [Hacker News](https://en.wikipedia.org/wiki/Toronto_Subway_%28typeface%29)
+- The death of the screen, for the better : [Hacker News](https://vedtam.go.ro/blog/the-death-of-the-screen/)
+- CP/M 2.2 on physical hardware : [Hacker News](https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html)
+
 ## 2027-01-01
 
 - River-1-Base: an open-weight model with 2.66T parameters : [Hacker News](https://river.ai/river-1-base)
